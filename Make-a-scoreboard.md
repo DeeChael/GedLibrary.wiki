@@ -5,6 +5,7 @@ Bukkit has some limit on scoreboard, so GedLibrary is using nms to make scoreboa
 You can't create a new scoreboard with code:
 
 `import org.gedstudio.library.bukkit.scoreboard.GScoreBoard`
+
 `new GScoreBoard(String title, String... context)`
 
 because org.gedstudio.library.bukkit.scoreboard.GScoreBoard is a interface not a class
