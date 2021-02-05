@@ -33,3 +33,7 @@ To create a new boss bar:
 To create a new scoreboard:
 
 `GedLibrary.getInstance().createNewScoreboard(String title, String... context)` return GScoreBoard
+
+To get a item
+
+`GedLibrary.getInstance().getItem(org.bukkit.inventory.ItemStack itemStack)` return GItem
