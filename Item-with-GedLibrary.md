@@ -8,7 +8,7 @@ But you cannot save org.bukkit.inventory.ItemStack as a file!
 
 So GItem is better than ItemStack
 
-You can get GItem with `new GItem(org.bukkit.inventory.ItemStack itemStack)` or `new GItem(org.bukkit.Material)`
+You can get GItem with `GedLibaray.getInstance().getItem(org.bukkit.inventory.ItemStack itemStack)`
 
 Don't worry, all data will be saved in GItem!
 
